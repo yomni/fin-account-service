@@ -41,6 +41,6 @@
 
 상세한 아키텍처 제원과 구동 방법은 아래의 개별 문서를 참고해 주세요.
 
-* [비즈니스 제약 및 계정 정책서 (POLICY.md)](./POLICY.md)
+* [비즈니스 제약 및 계정 정책서 (POLICY.md)](./docs/POLICY.md)
 * [시스템 요구사항 및 인프라 명세 (REQUIREMENTS.md)](./REQUIREMENTS.md)
 * [로컬 빌드 및 테스트 환경 구동 가이드 (RUN.md)](./RUN.md)
